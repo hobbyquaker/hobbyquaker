@@ -11,7 +11,7 @@ If one of them is useful to you as well, that makes me very happy.
 ### 📡 MQTT
 
 - **[mqtt-smarthome](https://github.com/mqtt-smarthome/mqtt-smarthome)** <small>★&nbsp;455</small> – A convention for MQTT as the central bus of a smart home
-- **[she](https://github.com/hobbyquaker/she)** <small>★&nbsp;17</small> – Scriptable smart home automation engine
+- **[she](https://github.com/hobbyquaker/she)** <small>★&nbsp;18</small> – Scriptable smart home automation engine
 - **[feezal](https://github.com/feezal/feezal)** <small>★&nbsp;14</small> – Build MQTT-driven apps and dashboards visually
 - **[mqtt2matter](https://github.com/hobbyquaker/mqtt2matter)** – Compose Matter devices and map them onto MQTT topics
 - **[awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt)** <small>★&nbsp;2416</small> – A curated list of MQTT brokers, clients, tools and resources
