@@ -6,7 +6,7 @@ If one of them is useful to you as well, that makes me very happy.
 
 > I don't take donations. If you like a project, a ⭐ on GitHub is the nicest thank-you.
 
-## Projects I maintain
+## Projects I'm maintaining
 
 ### 📡 MQTT
 
@@ -54,7 +54,6 @@ If one of them is useful to you as well, that makes me very happy.
 <details>
 <summary>No longer maintained, but they had their moment.</summary>
 
-- **[ioBroker](https://github.com/ioBroker)** – Founded ioBroker as ccu.io's successor; today a large open-source smart home platform
 - **[ccu.io](https://github.com/hobbyquaker/ccu.io)** – Script engine, adapters and web server for the Homematic CCU, where ioBroker started
 - **[homekit2mqtt](https://github.com/hobbyquaker/homekit2mqtt)** – HomeKit ⇄ MQTT bridge
 - **[mqtt-admin](https://github.com/hobbyquaker/mqtt-admin)** – MQTT web frontend
