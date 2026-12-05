@@ -54,7 +54,6 @@ If one of them is useful to you as well, that makes me very happy.
 <details>
 <summary>No longer maintained, but they had their moment.</summary>
 
-- **[ioBroker](https://github.com/ioBroker)** – Founded ioBroker as ccu.io's successor; today a large open-source smart home platform
 - **[ccu.io](https://github.com/hobbyquaker/ccu.io)** <small>★&nbsp;64</small> – Script engine, adapters and web server for the Homematic CCU, where ioBroker started
 - **[homekit2mqtt](https://github.com/hobbyquaker/homekit2mqtt)** <small>★&nbsp;359</small> – HomeKit ⇄ MQTT bridge
 - **[mqtt-admin](https://github.com/hobbyquaker/mqtt-admin)** <small>★&nbsp;129</small> – MQTT web frontend
