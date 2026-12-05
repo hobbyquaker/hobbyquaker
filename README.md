@@ -6,7 +6,7 @@ If one of them is useful to you as well, that makes me very happy.
 
 > I don't take donations. If you like a project, a ⭐ on GitHub is the nicest thank-you.
 
-## Projects I maintain
+## Projects I'm maintaining
 
 ### 📡 MQTT
 
