@@ -22,7 +22,7 @@ If one of them is useful to you as well, that makes me very happy.
 
 - **[openccu-lite](https://github.com/openccu-lite/openccu-lite)** <small>★&nbsp;14</small> – Alternative Homematic CCU Firmware, Fork of OpenCCU
 - **[RedMatic](https://github.com/rdmtc/RedMatic)** <small>★&nbsp;528</small> – Node-RED as an addon for the CCU3, OpenCCU and openccu-lite
-- **[homematic-manager](https://github.com/hobbyquaker/homematic-manager)** <small>★&nbsp;199</small> – Device configuration and administration
+- **[homematic-manager](https://github.com/hobbyquaker/homematic-manager)** <small>★&nbsp;200</small> – Device configuration and administration
 - **[awesome-homematic](https://github.com/homematic-community/awesome-homematic)** <small>★&nbsp;215</small> – A curated list of Homematic links
 
 **openccu-lite and (Open)CCU Addons:** **[hm2mqtt.js](https://github.com/hobbyquaker/hm2mqtt.js)** <small>★&nbsp;23</small> · **[ccu-addon-mosquitto](https://github.com/homematic-community/ccu-addon-mosquitto)** <small>★&nbsp;35</small> · **[ccu-addon-battery](https://github.com/hobbyquaker/ccu-addon-battery)** · [… more](https://github.com/orgs/openccu-lite/repositories?q=addon)
