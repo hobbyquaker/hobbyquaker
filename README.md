@@ -16,7 +16,7 @@ If one of them is useful to you as well, that makes me very happy.
 - **[mqtt2matter](https://github.com/hobbyquaker/mqtt2matter)** – Compose Matter devices and map them onto MQTT topics
 - **[awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt)** <small>★&nbsp;2422</small> – A curated list of MQTT brokers, clients, tools and resources
 
-**\*2mqtt bridges:** **[lgtv2mqtt](https://github.com/hobbyquaker/lgtv2mqtt)** <small>★&nbsp;117</small> · **[unifi2mqtt](https://github.com/hobbyquaker/unifi2mqtt)** <small>★&nbsp;81</small> · **[influx4mqtt](https://github.com/hobbyquaker/influx4mqtt)** <small>★&nbsp;38</small> · **[speedtest2mqtt](https://github.com/hobbyquaker/speedtest2mqtt)** <small>★&nbsp;13</small> · [… more](https://github.com/hobbyquaker?tab=repositories&q=mqtt)
+**\*2mqtt bridges:** **[lgtv2mqtt](https://github.com/hobbyquaker/lgtv2mqtt)** <small>★&nbsp;118</small> · **[unifi2mqtt](https://github.com/hobbyquaker/unifi2mqtt)** <small>★&nbsp;81</small> · **[influx4mqtt](https://github.com/hobbyquaker/influx4mqtt)** <small>★&nbsp;38</small> · **[speedtest2mqtt](https://github.com/hobbyquaker/speedtest2mqtt)** <small>★&nbsp;13</small> · [… more](https://github.com/hobbyquaker?tab=repositories&q=mqtt)
 
 ### 🏠 Homematic
 
