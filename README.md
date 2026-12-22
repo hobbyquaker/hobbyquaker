@@ -16,7 +16,7 @@ If one of them is useful to you as well, that makes me very happy.
 - **[mqtt2matter](https://github.com/hobbyquaker/mqtt2matter)** – Compose Matter devices and map them onto MQTT topics
 - **[awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt)** <small>★&nbsp;2422</small> – A curated list of MQTT brokers, clients, tools and resources
 
-**\*2mqtt bridges:** **[lgtv2mqtt](https://github.com/hobbyquaker/lgtv2mqtt)** <small>★&nbsp;118</small> · **[unifi2mqtt](https://github.com/hobbyquaker/unifi2mqtt)** <small>★&nbsp;81</small> · **[influx4mqtt](https://github.com/hobbyquaker/influx4mqtt)** <small>★&nbsp;38</small> · **[speedtest2mqtt](https://github.com/hobbyquaker/speedtest2mqtt)** <small>★&nbsp;13</small> · [… more](https://github.com/hobbyquaker?tab=repositories&q=mqtt)
+**\*2mqtt bridges:** **[lgtv2mqtt](https://github.com/hobbyquaker/lgtv2mqtt)** <small>★&nbsp;117</small> · **[unifi2mqtt](https://github.com/hobbyquaker/unifi2mqtt)** <small>★&nbsp;81</small> · **[influx4mqtt](https://github.com/hobbyquaker/influx4mqtt)** <small>★&nbsp;38</small> · **[speedtest2mqtt](https://github.com/hobbyquaker/speedtest2mqtt)** <small>★&nbsp;13</small> · [… more](https://github.com/hobbyquaker?tab=repositories&q=mqtt)
 
 ### 🏠 Homematic
 
@@ -33,7 +33,7 @@ If one of them is useful to you as well, that makes me very happy.
 
 ### 📚 Libraries
 
-- **[lgtv2](https://github.com/hobbyquaker/lgtv2)** <small>★&nbsp;353</small> – Control LG webOS TVs from Node.js
+- **[lgtv2](https://github.com/hobbyquaker/lgtv2)** <small>★&nbsp;352</small> – Control LG webOS TVs from Node.js
 - **[artnet](https://github.com/hobbyquaker/artnet)** <small>★&nbsp;126</small> – Art-Net / DMX512 for Node.js
 
 **Homematic and CUL:** **[binrpc](https://github.com/hobbyquaker/binrpc)** <small>★&nbsp;15</small> · **[cul](https://github.com/hobbyquaker/cul)** <small>★&nbsp;29</small> · **[homematic-rega](https://github.com/hobbyquaker/homematic-rega)** · **[homematic-xmlrpc](https://github.com/hobbyquaker/homematic-xmlrpc)** · **[hm-simulator](https://github.com/hobbyquaker/hm-simulator)**
@@ -55,7 +55,7 @@ If one of them is useful to you as well, that makes me very happy.
 <summary>No longer maintained, but they had their moment.</summary>
 
 - **[ccu.io](https://github.com/hobbyquaker/ccu.io)** <small>★&nbsp;64</small> – Script engine, adapters and web server for the Homematic CCU, where ioBroker started
-- **[homekit2mqtt](https://github.com/hobbyquaker/homekit2mqtt)** <small>★&nbsp;359</small> – HomeKit ⇄ MQTT bridge
+- **[homekit2mqtt](https://github.com/hobbyquaker/homekit2mqtt)** <small>★&nbsp;358</small> – HomeKit ⇄ MQTT bridge
 - **[mqtt-admin](https://github.com/hobbyquaker/mqtt-admin)** <small>★&nbsp;129</small> – MQTT web frontend
 - **[node-red-contrib-zigbee](https://github.com/hobbyquaker/node-red-contrib-zigbee)** <small>★&nbsp;84</small> – Zigbee nodes for Node-RED
 - **[mqtt-scripts](https://github.com/hobbyquaker/mqtt-scripts)** <small>★&nbsp;62</small> – Script runner for MQTT smart homes
