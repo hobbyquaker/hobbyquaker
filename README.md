@@ -14,7 +14,7 @@ If one of them is useful to you as well, that makes me very happy.
 - **[she](https://github.com/hobbyquaker/she)** <small>★&nbsp;21</small> – Scriptable smart home automation engine
 - **[feezal](https://github.com/feezal/feezal)** <small>★&nbsp;15</small> – Build MQTT-driven apps and dashboards visually
 - **[mqtt2matter](https://github.com/hobbyquaker/mqtt2matter)** – Compose Matter devices and map them onto MQTT topics
-- **[awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt)** <small>★&nbsp;2422</small> – A curated list of MQTT brokers, clients, tools and resources
+- **[awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt)** <small>★&nbsp;2423</small> – A curated list of MQTT brokers, clients, tools and resources
 
 **\*2mqtt bridges:** **[lgtv2mqtt](https://github.com/hobbyquaker/lgtv2mqtt)** <small>★&nbsp;117</small> · **[unifi2mqtt](https://github.com/hobbyquaker/unifi2mqtt)** <small>★&nbsp;81</small> · **[influx4mqtt](https://github.com/hobbyquaker/influx4mqtt)** <small>★&nbsp;38</small> · **[speedtest2mqtt](https://github.com/hobbyquaker/speedtest2mqtt)** <small>★&nbsp;13</small> · [… more](https://github.com/hobbyquaker?tab=repositories&q=mqtt)
 
@@ -45,7 +45,6 @@ If one of them is useful to you as well, that makes me very happy.
 
 ### 🧰 Misc
 
-- **[BeeProject](https://github.com/hobbyquaker/BeeProject)** - Project management and wiki
 - **[ebr](https://github.com/hobbyquaker/ebr)** – Thread border router from ESP32 parts (P4 + H2) with a status display, joins Apple Home's Thread network as a Matter device
 - **[discowall](https://github.com/hobbyquaker/discowall)** – Forwards mDNS and SSDP between a router's interfaces, by rules
 - **[… more](https://github.com/hobbyquaker?tab=repositories)**
