@@ -46,6 +46,8 @@ If one of them is useful to you as well, that makes me very happy.
 ### 🧰 Misc
 
 - **[BeeProject](https://github.com/hobbyquaker/BeeProject)** - Self-hosted project management and wiki
+- **[SourHouse3D](https://github.com/feezal/SourHouse3D)** – Model your own house in 3D in the browser: storeys, roofs, stairs, furniture and garden, to exact measures
+- **[phonehome](https://github.com/hobbyquaker/phonehome)** – Shows which device at home sends how much to whom
 - **[ebr](https://github.com/hobbyquaker/ebr)** – Thread border router from ESP32 parts (P4 + H2) with a status display, joins Apple Home's Thread network as a Matter device
 - **[discowall](https://github.com/hobbyquaker/discowall)** – Forwards mDNS and SSDP between a router's interfaces, by rules
 - **[… more](https://github.com/hobbyquaker?tab=repositories)**
