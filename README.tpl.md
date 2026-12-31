@@ -31,18 +31,6 @@ If one of them is useful to you as well, that makes me very happy.
 
 **[node-red-contrib-ccu](https://github.com/rdmtc/node-red-contrib-ccu)** · **[node-red-contrib-lgtv](https://github.com/hobbyquaker/node-red-contrib-lgtv)** · **[RedMatic-HomeKit](https://github.com/rdmtc/RedMatic-HomeKit)** · **[RedMatic-Matter](https://github.com/rdmtc/RedMatic-Matter)** · [… more](https://github.com/search?q=node-red-contrib+in%3Aname+user%3Ahobbyquaker+user%3Ardmtc&type=repositories)
 
-### 📚 Libraries
-
-- **[lgtv2](https://github.com/hobbyquaker/lgtv2)** – Control LG webOS TVs from Node.js
-- **[artnet](https://github.com/hobbyquaker/artnet)** – Art-Net / DMX512 for Node.js
-
-**Homematic and CUL:** **[binrpc](https://github.com/hobbyquaker/binrpc)** · **[cul](https://github.com/hobbyquaker/cul)** · **[homematic-rega](https://github.com/hobbyquaker/homematic-rega)** · **[homematic-xmlrpc](https://github.com/hobbyquaker/homematic-xmlrpc)** · **[hm-simulator](https://github.com/hobbyquaker/hm-simulator)**
-
-### 🎮 Games
-
-- **[Wiesenfront](https://github.com/hobbyquaker/wiesenfront)** – Comic-style tower defense without waves
-- **[Gigabash](https://github.com/hobbyquaker/gigabash)** – Vertical space shooter with sectors, bosses and a skill tree
-
 ### 🧰 Misc
 
 - **[BeeProject](https://github.com/hobbyquaker/BeeProject)** - Self-hosted project management and wiki
@@ -51,6 +39,18 @@ If one of them is useful to you as well, that makes me very happy.
 - **[ebr](https://github.com/hobbyquaker/ebr)** – Thread border router from ESP32 parts (P4 + H2) with a status display, joins Apple Home's Thread network as a Matter device
 - **[discowall](https://github.com/hobbyquaker/discowall)** – Forwards mDNS and SSDP between a router's interfaces, by rules
 - **[… more](https://github.com/hobbyquaker?tab=repositories)**
+
+### 🎮 Games
+
+- **[Wiesenfront](https://github.com/hobbyquaker/wiesenfront)** – Comic-style tower defense without waves
+- **[Gigabash](https://github.com/hobbyquaker/gigabash)** – Vertical space shooter with sectors, bosses and a skill tree
+
+### 📚 Libraries
+
+- **[lgtv2](https://github.com/hobbyquaker/lgtv2)** – Control LG webOS TVs from Node.js
+- **[artnet](https://github.com/hobbyquaker/artnet)** – Art-Net / DMX512 for Node.js
+
+**Homematic and CUL:** **[binrpc](https://github.com/hobbyquaker/binrpc)** · **[cul](https://github.com/hobbyquaker/cul)** · **[homematic-rega](https://github.com/hobbyquaker/homematic-rega)** · **[homematic-xmlrpc](https://github.com/hobbyquaker/homematic-xmlrpc)** · **[hm-simulator](https://github.com/hobbyquaker/hm-simulator)**
 
 ## Earlier projects
 
